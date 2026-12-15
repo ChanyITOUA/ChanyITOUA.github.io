@@ -139,3 +139,15 @@ p {
 body {
     font-family: "Times New Roman", Times, serif !important;
 }
+body {
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+
+    background-image: url("fond.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
