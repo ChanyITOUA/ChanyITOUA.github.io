@@ -221,3 +221,30 @@ body {
 .btn-projet:hover {
     background: #123b70;
 }
+
+.apropos-section {
+    margin: 30px 0;
+    padding: 0 17px;
+}
+
+.apropos-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #91caff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.apropos-card h2 {
+    color: #123b70;
+    margin-bottom: 18px;
+    font-size: 26px;
+}
+
+.apropos-card p {
+    color: #123b70;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
