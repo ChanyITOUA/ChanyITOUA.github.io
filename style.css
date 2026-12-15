@@ -134,3 +134,8 @@ p {
     margin: 15px auto;
     line-height: 1.8;
 }
+
+/* Police Times New Roman sur tout le portfolio */
+body {
+    font-family: "Times New Roman", Times, serif !important;
+}
