@@ -165,3 +165,69 @@ body {
     background-attachment: fixed;
     background-size: cover;
 }
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: "Times New Roman", Times, serif;
+    background: #eaf4ff;
+    text-align: center;
+}
+
+.portfolio {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 25px;
+    overflow: hidden;
+
+    background-image: url("fond.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+    color: #102b55;
+}
+
+.portfolio h1 {
+    font-size: 32px;
+}
+
+.portfolio h2 {
+    margin-bottom: 10px;
+}
+
+.photo-profil {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #3189e8;
+    margin: 10px auto;
+    display: block;
+}
+
+.portfolio p {
+    max-width: 850px;
+    margin: 10px auto;
+    line-height: 1.6;
+}
+
+.portfolio section {
+    margin: 22px auto;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .portfolio {
+        padding: 15px;
+    }
+
+    .portfolio h1 {
+        font-size: 25px;
+    }
+}
