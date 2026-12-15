@@ -1,229 +1,85 @@
+/* REGLAGES GENERAUX */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f4f6fa;
-    color: #222;
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+    color: #102b55;
     line-height: 1.7;
+    min-height: 100vh;
+    padding: 25px 12px;
+
+    /* Fond bleu scientifique */
+    background:
+        radial-gradient(circle at 10% 15%, #45a9e8 0, transparent 30%),
+        radial-gradient(circle at 90% 85%, #268acb 0, transparent 35%),
+        radial-gradient(circle at 80% 10%, #a9e2ff 0, transparent 25%),
+        linear-gradient(135deg, #07518a, #9bd9f7, #07518a);
+
+    background-attachment: fixed;
 }
 
-header {
-    background: #172554;
-    color: white;
-    padding: 25px;
-    text-align: center;
-}
-
-header h1 {
-    font-size: 28px;
-}
-
-nav {
-    margin-top: 15px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 12px;
-}
-
-nav a:hover {
-    color: #60a5fa;
-}
-
-.hero {
-    background: linear-gradient(135deg, #172554, #2563eb);
-    color: white;
-    text-align: center;
-    padding: 100px 20px;
-}
-
-.hero h2 {
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.btn {
-    display: inline-block;
-    background: white;
-    color: #172554;
-    padding: 12px 25px;
-    margin-top: 25px;
-    text-decoration: none;
+/* PANNEAU CENTRAL */
+.portfolio {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
     border-radius: 25px;
-    font-weight: bold;
+    background: rgba(235, 247, 255, 0.88);
+    border: 2px solid rgba(255,255,255,0.8);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
 }
 
-section {
-    padding: 60px 10%;
+/* PHOTO DE PROFIL */
+.photo-profil {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 15px;
+    border: 4px solid #3189e8;
 }
 
-section h2 {
-    color: #172554;
+/* TITRE PRINCIPAL */
+.portfolio h1 {
+    font-size: 34px;
+    color: #102b55;
     margin-bottom: 20px;
 }
 
-.projet {
-    background: white;
-    padding: 25px;
-    margin: 20px 0;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #00000012;
-}
-
-footer {
-    background: #172554;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-@media (max-width: 600px) {
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
-.photo-profil {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    object-fit: cover;
-    display: block;
-    margin: 20px auto;
-    border: 4px solid #2563eb;
-}
-    .hero h2 {
-        font-size: 28px;
-    }
-
-    section {
-        padding: 40px 6%;
-    }
-}
-
-/* Centrer le contenu du portfolio */
-body {
-    text-align: center;
-}
-
-/* Centrer et arrondir la photo */
-.photo-profil {
-    display: block;
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 50%;
-    margin: 20px auto;
-    border: 4px solid #2563eb;
-}
-
-/* Espacer les différentes rubriques */
-section {
-    margin: 30px auto;
-}
-
-/* Limiter la largeur des paragraphes */
-p {
-    max-width: 900px;
-    margin: 15px auto;
-    line-height: 1.8;
-}
-
-/* Police Times New Roman sur tout le portfolio */
-body {
-    font-family: "Times New Roman", Times, serif !important;
-}
-body {
-    font-family: "Times New Roman", Times, serif;
-    text-align: center;
-
-    background-image: url("fond.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-
-    min-height: 100vh;
-}
-body {
-    font-family: "Times New Roman", Times, serif;
-    text-align: center;
-    min-height: 100vh;
-    margin: 0;
-
-    background:
-        radial-gradient(circle at 15% 20%, #b9e5ff 0, transparent 35%),
-        radial-gradient(circle at 85% 75%, #a5d8f5 0, transparent 35%),
-        linear-gradient(135deg, #eaf6ff, #8bc9ed, #d9efff);
-
-    background-attachment: fixed;
-    background-size: cover;
-}
-
-body {
-    margin: 0;
-    padding: 30px 15px;
-    font-family: "Times New Roman", Times, serif;
-    background: #eaf4ff;
-    text-align: center;
-}
-
-.portfolio {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 25px;
-    border-radius: 25px;
-    overflow: hidden;
-
-    background-image: url("fond.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
-    color: #102b55;
-}
-
-.portfolio h1 {
-    font-size: 32px;
-}
-
+/* TITRES DES RUBRIQUES */
 .portfolio h2 {
-    margin-bottom: 10px;
+    color: #123b70;
+    font-size: 27px;
+    margin-bottom: 12px;
 }
 
-.photo-profil {
-    width: 130px;
-    height: 130px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid #3189e8;
-    margin: 10px auto;
-    display: block;
+/* SECTIONS */
+.portfolio section {
+    padding: 22px 10px;
+    border-bottom: 2px solid #48a9ed;
+    margin: 0 auto;
 }
 
+.portfolio section:last-child {
+    border-bottom: none;
+}
+
+/* PARAGRAPHES */
 .portfolio p {
     max-width: 850px;
     margin: 10px auto;
-    line-height: 1.6;
+    font-size: 18px;
+    line-height: 1.7;
 }
 
-.portfolio section {
-    margin: 22px auto;
-}
-.portfolio {
-    background-image: url("fond.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
+/* ADAPTATION AUX TELEPHONES */
 @media (max-width: 600px) {
     body {
         padding: 10px;
@@ -234,6 +90,19 @@ body {
     }
 
     .portfolio h1 {
-        font-size: 25px;
+        font-size: 26px;
+    }
+
+    .portfolio h2 {
+        font-size: 22px;
+    }
+
+    .portfolio p {
+        font-size: 16px;
+    }
+
+    .photo-profil {
+        width: 115px;
+        height: 115px;
     }
 }
