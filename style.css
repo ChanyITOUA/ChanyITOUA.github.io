@@ -151,3 +151,17 @@ body {
 
     min-height: 100vh;
 }
+body {
+    font-family: "Times New Roman", Times, serif;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+
+    background:
+        radial-gradient(circle at 15% 20%, #b9e5ff 0, transparent 35%),
+        radial-gradient(circle at 85% 75%, #a5d8f5 0, transparent 35%),
+        linear-gradient(135deg, #eaf6ff, #8bc9ed, #d9efff);
+
+    background-attachment: fixed;
+    background-size: cover;
+}
