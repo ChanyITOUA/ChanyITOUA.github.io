@@ -106,3 +106,31 @@ footer {
         padding: 40px 6%;
     }
 }
+
+/* Centrer le contenu du portfolio */
+body {
+    text-align: center;
+}
+
+/* Centrer et arrondir la photo */
+.photo-profil {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px auto;
+    border: 4px solid #2563eb;
+}
+
+/* Espacer les différentes rubriques */
+section {
+    margin: 30px auto;
+}
+
+/* Limiter la largeur des paragraphes */
+p {
+    max-width: 900px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
