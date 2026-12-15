@@ -217,6 +217,12 @@ body {
 .portfolio section {
     margin: 22px auto;
 }
+.portfolio {
+    background-image: url("fond.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
 
 @media (max-width: 600px) {
     body {
